@@ -6,5 +6,5 @@ graylog:
   patch_version: '3'
   release: 1
 forwarder:
-  version: '7.9'
+  version: '7.10'
   release: 1
